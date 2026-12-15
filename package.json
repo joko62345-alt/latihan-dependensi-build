@@ -1,3 +1,4 @@
+
 {
   "name": "latihan-dependensi-build",
   "version": "1.0.0",
@@ -5,7 +6,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "build": "echo 'Build step placeholder' && exit 0",
+    "build": "node --check index.js",
     "test": "echo 'Test placeholder' && exit 0",
     "lint": "echo 'Lint placeholder' && exit 0"
   },
